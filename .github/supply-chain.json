@@ -1,0 +1,17 @@
+{
+  "releaseAgeDays": 7,
+  "gradle": { "builds": ["."] },
+  "npm": {
+    "lockfiles": [],
+    "registries": ["https://registry.npmjs.org"]
+  },
+  "maven": {
+    "repositories": [
+      "https://repo1.maven.org/maven2",
+      "https://plugins.gradle.org/m2"
+    ]
+  },
+  "trustedPackages": {
+    "GitHub Actions": { "owners": ["leanish"] }
+  }
+}
